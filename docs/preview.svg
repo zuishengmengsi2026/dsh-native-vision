@@ -1,57 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="An image message is routed across a bridge from a text-only model to a vision-capable model">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Without the plugin the model only sees a placeholder and cannot read the picture; with it the image reaches a vision model unchanged and the table figures are read correctly">
   <defs>
-    <linearGradient id="bridgeGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4f8cff"/>
-      <stop offset="1" stop-color="#7b5cff"/>
+    <linearGradient id="bgL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f5f7"/><stop offset="1" stop-color="#e8eaee"/>
     </linearGradient>
-    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    <linearGradient id="bgR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf7ef"/><stop offset="1" stop-color="#d8f0e2"/>
     </linearGradient>
   </defs>
-
-  <rect x="0" y="0" width="640" height="300" rx="16" fill="#12141c"/>
-  <rect x="16" y="16" width="608" height="268" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
-
-  <!-- incoming image card -->
-  <g>
-    <rect x="48" y="104" width="120" height="92" rx="10" fill="url(#panelGrad)" stroke="#ffffff" stroke-opacity="0.22"/>
-    <rect x="62" y="118" width="92" height="52" rx="6" fill="#2a3040"/>
-    <circle cx="84" cy="136" r="7" fill="#8fb4ff"/>
-    <path d="M62 170l26-24 18 16 14-11 34 19z" fill="#5b7bd6"/>
-    <rect x="62" y="178" width="56" height="6" rx="3" fill="#ffffff" fill-opacity="0.35"/>
-  </g>
-
-  <!-- arrow into bridge -->
-  <path d="M176 150h44" stroke="#4f8cff" stroke-width="3" stroke-linecap="round"/>
-  <path d="M214 142l10 8-10 8" fill="none" stroke="#4f8cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- bridge -->
-  <g>
-    <rect x="232" y="112" width="176" height="76" rx="14" fill="url(#bridgeGrad)"/>
-    <path d="M254 172c14-28 32-42 66-42s52 14 66 42" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
-    <path d="M254 172h132" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="320" cy="132" r="9" fill="#ffffff" fill-opacity="0.95"/>
-  </g>
-
-  <!-- arrow out of bridge -->
-  <path d="M416 150h44" stroke="#7b5cff" stroke-width="3" stroke-linecap="round"/>
-  <path d="M454 142l10 8-10 8" fill="none" stroke="#7b5cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- vision model node -->
-  <g>
-    <rect x="472" y="86" width="120" height="128" rx="12" fill="url(#panelGrad)" stroke="#ffffff" stroke-opacity="0.22"/>
-    <circle cx="532" cy="122" r="18" fill="#7b5cff" fill-opacity="0.9"/>
-    <circle cx="532" cy="122" r="7" fill="#ffffff"/>
-    <path d="M492 154h80" stroke="#ffffff" stroke-opacity="0.30" stroke-width="5" stroke-linecap="round"/>
-    <path d="M492 170h64" stroke="#ffffff" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
-    <path d="M492 186h44" stroke="#ffffff" stroke-opacity="0.16" stroke-width="5" stroke-linecap="round"/>
-  </g>
-
-  <!-- subtle route hint below: text-only model gets placeholder, then hands off -->
-  <g opacity="0.55">
-    <rect x="48" y="220" width="120" height="14" rx="7" fill="#ffffff" fill-opacity="0.10"/>
-    <rect x="48" y="242" width="72" height="10" rx="5" fill="#ffffff" fill-opacity="0.07"/>
-    <path d="M176 234c58 0 74-34 96-46" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
-  </g>
+  <rect width="640" height="300" fill="#ffffff"/>
+  <rect x="16" y="16" width="292" height="268" rx="12" fill="url(#bgL)" stroke="#c9ccd3" stroke-width="1.5"/>
+  <rect x="332" y="16" width="292" height="268" rx="12" fill="url(#bgR)" stroke="#5cb98a" stroke-width="1.5"/>
+  <text x="162" y="46" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#6b6f78" text-anchor="middle">BEFORE</text>
+  <text x="478" y="46" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#2f8b5c" text-anchor="middle">AFTER</text>
+  <rect x="60" y="66" width="204" height="96" rx="8" fill="#ffffff" stroke="#c9ccd3" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="60" y1="66" x2="264" y2="162" stroke="#d0555b" stroke-width="2.5" opacity="0.75"/>
+  <line x1="264" y1="66" x2="60" y2="162" stroke="#d0555b" stroke-width="2.5" opacity="0.75"/>
+  <text x="162" y="122" font-family="Segoe UI, sans-serif" font-size="22" fill="#b9bdc6" text-anchor="middle">[image]</text>
+  <text x="162" y="188" font-family="Segoe UI, sans-serif" font-size="13" fill="#8a8e97" text-anchor="middle">only a placeholder arrives</text>
+  <rect x="44" y="202" width="236" height="62" rx="10" fill="#ffffff" stroke="#d0555b" stroke-width="1.5"/>
+  <text x="162" y="228" font-family="Segoe UI, sans-serif" font-size="13" fill="#c0454b" text-anchor="middle">"I can't see the image."</text>
+  <text x="162" y="248" font-family="Segoe UI, sans-serif" font-size="11" fill="#9aa0a8" text-anchor="middle">table figures: unknown</text>
+  <rect x="376" y="66" width="204" height="96" rx="8" fill="#ffffff" stroke="#5cb98a" stroke-width="1.5"/>
+  <rect x="392" y="82" width="172" height="8" rx="3" fill="#c3d9cb"/>
+  <rect x="392" y="98" width="130" height="8" rx="3" fill="#d5e4da"/>
+  <line x1="392" y1="116" x2="564" y2="116" stroke="#b8d2c2" stroke-width="1"/>
+  <text x="400" y="136" font-family="Segoe UI, sans-serif" font-size="12" fill="#4a7a5e">Table 4</text>
+  <text x="556" y="136" font-family="Segoe UI, sans-serif" font-size="12" fill="#2f8b5c" text-anchor="end">31.86 / -6.73%</text>
+  <text x="478" y="188" font-family="Segoe UI, sans-serif" font-size="13" fill="#4a7a5e" text-anchor="middle">the picture itself arrives</text>
+  <rect x="360" y="202" width="236" height="62" rx="10" fill="#ffffff" stroke="#5cb98a" stroke-width="1.5"/>
+  <text x="478" y="228" font-family="Segoe UI, sans-serif" font-size="13" fill="#2f8b5c" text-anchor="middle">"Table 4: 31.86, -6.73%"</text>
+  <text x="478" y="248" font-family="Segoe UI, sans-serif" font-size="11" fill="#6f9b83" text-anchor="middle">read straight off the page</text>
+  <path d="M 292 150 L 332 150" stroke="#8a8e97" stroke-width="2"/>
+  <path d="M 326 144 L 333 150 L 326 156 Z" fill="#8a8e97"/>
+  <text x="312" y="136" font-family="Segoe UI, sans-serif" font-size="10" fill="#8a8e97" text-anchor="middle">switch</text>
 </svg>
