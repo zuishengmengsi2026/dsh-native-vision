@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Native Vision",
+    "description": "Give text-only models native vision: when a message carries an image, the step switches to a vision-capable model already configured in your DSH, so the model reads the picture itself instead of receiving a placeholder. No providers or model IDs are hardcoded — candidates are discovered from your configured providers at runtime. It only switches inside the provider you are already using, so a credit-based relay stays on credits instead of silently moving to a cash-billed account, and it prefers free tiers before lightweight ones. Only the llm service is required; an optional ocr_image tool appears when a local Python with rapidocr is found. Adds model requests only for image steps, and changes nothing when the current model can already see images.",
+    "detail": "docs/DETAIL.md"
+  }
+}
