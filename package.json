@@ -1,0 +1,58 @@
+{
+    "name":  "dsh-native-vision",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Give text-only models native vision: when a message contains an image, automatically switch the step to any vision-capable model already configured in this DSH. No hardcoded providers or models, no proxy, no extra API key.",
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "deepseek-harness",
+                     "cordis",
+                     "vision",
+                     "multimodal",
+                     "image",
+                     "ocr"
+                 ],
+      "repository": {
+    "type": "git",
+    "url": "https://github.com/zuishengmengsi2026/dsh-native-vision.git"
+  },
+  "license":  "MIT",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "ocr.py",
+                  "cordis.patch.yml",
+                  "locale/*.json",
+                  "docs",
+                  "icon.svg",
+                  "README.md",
+                  "README.zh.md",
+                  "LICENSE",
+                  "test"
+              ],
+    "scripts":  {
+                    "test":  "node test/selftest.mjs"
+                },
+    "engines":  {
+                    "dsh":  "^0.3.0-rc.1"
+                },
+    "peerDependencies":  {
+                             "@deepseek-ai/schemastery":  "^3.20.0"
+                         },
+    "peerDependenciesMeta":  {
+                                 "@deepseek-ai/schemastery":  {
+                                                                  "optional":  true
+                                                              }
+                             },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "author": "dsh-native-vision contributors"
+}
